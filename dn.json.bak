@@ -36,7 +36,6 @@
     "binance.com",
     "shutterstock.com",
     "depositphotos.com",
-    "fiverr.com",
     "agoda.com",
     "teamwork.com",
     "digitalocean.com",
@@ -2088,7 +2087,8 @@
     "dermalmd.com",
     "thedragontree.com",
     "fnction.co",
-    "thc-natural-line.de"
+    "thc-natural-line.de",
+    "platinumlist.net"
   ],
   "qrsts": {
     "flipkart.com": "affid=rk822827g",
@@ -2100,7 +2100,6 @@
     "binance.com": "ref=21253139",
     "myfonts.com": "refby=rk822827",
     "shutterstock.com": "rid=3639005",
-    "fiverr.com": "bta=1140405&brand=fiverrmarketplace",
     "agoda.com": "pcs=1&cid=1844797",
     "teamwork.com": "ref=kravi&friend=1",
     "templatemonster.com": "aff=rk822827",
@@ -2182,7 +2181,6 @@
     "coinbase.com": "https://www.coinbase.com/join/54ab717dbbfb74b9a500009e",
     "binance.com": "http://www.binance.com/?ref=21253139",
     "shutterstock.com": "http://www.shutterstock.com/?rid=3639005",
-    "fiverr.com": "https://go.fiverr.com/visit/?bta=1140405&brand=fiverrmarketplace",
     "agoda.com": "https://www.agoda.com/partners/partnersearch.aspx?pcs=1&cid=1720581&hl=en-us",
     "teamwork.com": "https://www.teamwork.com/partner/5h3umlfikm",
     "digitalocean.com": "https://m.do.co/c/744c270b22f7",
@@ -4232,6 +4230,7 @@
     "dermalmd.com": "https://www.awin1.com/cread.php?awinmid=128551&awinaffid=1860520&ued=https%3A%2F%2Fdermalmd.com%2F&platform=pl",
     "thedragontree.com": "https://www.awin1.com/cread.php?awinmid=128995&awinaffid=1860520&ued=https%3A%2F%2Fthedragontree.com%2F&platform=pl",
     "fnction.co": "https://www.awin1.com/cread.php?awinmid=129125&awinaffid=1860520&ued=https%3A%2F%2Ffnction.co%2F&platform=pl",
-    "thc-natural-line.de": "https://www.awin1.com/cread.php?awinmid=129139&awinaffid=1860520&ued=https%3A%2F%2Fthc-natural-line.de%2F&platform=pl"
+    "thc-natural-line.de": "https://www.awin1.com/cread.php?awinmid=129139&awinaffid=1860520&ued=https%3A%2F%2Fthc-natural-line.de%2F&platform=pl",
+    "platinumlist.net": "https://platinumlist.net/aff/?ref=y2i1zgz&link="
   }
 }
