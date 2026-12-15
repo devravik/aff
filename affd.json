@@ -4304,7 +4304,9 @@
     "playerscouture.com",
     "www.playerscouture.com",
     "worldvisahub.com",
-    "www.worldvisahub.com"
+    "www.worldvisahub.com",
+    "skydo.com",
+    "www.skydo.com"
   ],
   "query_strings": [
     "affid=rk822827g",
@@ -7744,6 +7746,8 @@
     "aff=Lbwc0oV1",
     "aff=p0OzDTC",
     "aff=p0OzDTC",
+    "",
+    "",
     "",
     "",
     "",
@@ -12830,6 +12834,8 @@
     "playerscouture.com": "https://www.awin1.com/cread.php?awinmid=125396&awinaffid=1860520&ued=https%3A%2F%2Fplayerscouture.com%2F&platform=pl",
     "www.playerscouture.com": "https://www.awin1.com/cread.php?awinmid=125396&awinaffid=1860520&ued=https%3A%2F%2Fplayerscouture.com%2F&platform=pl",
     "worldvisahub.com": "https://www.awin1.com/cread.php?awinmid=130525&awinaffid=1860520&ued=https%3A%2F%2Fwww.worldvisahub.com%2F&platform=pl",
-    "www.worldvisahub.com": "https://www.awin1.com/cread.php?awinmid=130525&awinaffid=1860520&ued=https%3A%2F%2Fwww.worldvisahub.com%2F&platform=pl"
+    "www.worldvisahub.com": "https://www.awin1.com/cread.php?awinmid=130525&awinaffid=1860520&ued=https%3A%2F%2Fwww.worldvisahub.com%2F&platform=pl",
+    "skydo.com": "https://join.skydo.com/ravi-krishanan",
+    "www.skydo.com": "https://join.skydo.com/ravi-krishanan"
   }
 }
